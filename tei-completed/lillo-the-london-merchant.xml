@@ -973,7 +973,7 @@ and declare—what Woman's Modesty should hide.</p>
     <div n="3" type="scene">
      <head>SCENE III.</head>
      <stage>Barnwell.</stage>
-     <sp>
+     <sp who="#george_barnwell">
       <p>I might have trusted <hi>Trueman</hi> to have applied to my Uncle to have repaired the Wrong I have done
 <pb n="18" facs="29"/>
 my Master; but what of <hi>Millwood</hi>? must I expose her too? ungenerous and base! then Heav'n requires it not.—But Heaven requires that I forsake her. What! never see her more! Does Heaven require that,—I hope I may see her, and Heav'n not be offended. Presumptuous Hope,—dearly already have I prov'd my Frailty; should I once more tempt Heav'n, I may be left to fall never to rise again. Yet shall I leave her, for ever leave her, and not let her know the Cause? She who loves me with such a boundless Passion; can Cruelty be Duty? I judge of what she then must feel, by what I now indure. The love of Life and fear of Shame, oppos'd by Inclination strong as Death or Shame, like Wind and Tide in raging Conflict met, when neither can prevail, keep me in doubt.—How then can I determines.</p>
@@ -1413,7 +1413,7 @@ in her own Family) that you were entertain'd at her House, and stay'd with her a
      <pb n="27" facs="38"/>
      <head>SCENE XIV.</head>
      <stage>Barnwell.</stage>
-     <sp>
+     <sp who="#george_barnwell">
       <p>What have I done.—Were my Resolutions founded on Reason, and sincerely made,—why then has Heaven suffer'd me to fall? I sought not the Occasion; and, if my Heart deceives me not, Compassion and Generosity were my Motives.—Is Virtue inconsistent with it self, or are Vice and Virtue only empty Names? Or do they depend on Accidents, beyond our Power to produce, or to prevent,—wherein we have no Part, and yet must be determin'd by the Event?—But why should I attempt to reason? All is Confusion, Horror, and Remorse;—I find I am lost, cast down from all my late erected Hopes, and plung'd again in Guilt, yet scarce know how or why—</p>
       <l>
        <hi>Such undistinguish'd Horrors make my Brain,</hi>
@@ -1490,7 +1490,7 @@ has bestowed some good peculiar to it self.—It is the industrious Merchant's B
       <stage>[<hi>Gives a Letter,</hi> Maria <hi>reads.</hi>
       </stage>
      </sp>
-     <sp>
+     <sp who="#maria">
       <p>Trueman,<lb/>
 I Know my Absence will surprize my honour'd Master, and your self; and the more, when you shall understand that the Reason of my withdrawing, is my having embezzled part of the Cash with which I was entrusted. After this, 'tis needless to inform you that I intend never to return again: Though this might have been known, by examining my Accounts; yet, to prevent that unnecessary Trouble, and to cut off all fruitless Expectations of my Return, I have left this from the lost<lb/>
 George Barnwell.</p>
@@ -1729,7 +1729,7 @@ but affected a most passionate Fit of Grief;—rail'd at her Fate, and curs'd he
      <head>SCENE V.</head>
      <stage>A Walk at some Distance from a Country Seat.</stage>
      <stage>Barnwell.</stage>
-     <sp>
+     <sp who="#george_barnwell">
       <p>A dismal Gloom obscures the Face of Day; either the Sun has slip'd behind a Cloud, or journeys down the West of Heaven, with more than common Speed, to avoid the Sight of what I'm doom'd to act. Since I set forth on this accursed Design, where'er I tread, methinks, the solid Earth trembles beneath my Feet.—Yonder limpid
 <pb n="37" facs="48"/>
 Stream, whose hoary Fall has made a natural Cascade, as I pass'd by, in doleful Accents seem'd to murmur, Murder. The Earth, the Air, and Water, seem concern'd; but that's not strange, the World is punish'd, and Nature feels the Shock, when Providence permits a good Man's Fall!—Just Heaven! Then what shou'd I be! for him that was my Father's only Brother, and since his Death has been to me a Father, who took me up an Infant, and an Orphan; rear'd me with tenderest Care, and still indulged me with most paternal Fondness;—yet here I stand avow'd his destin'd Murderer:—I stiffen with Horror at my own Impiety;—'tis yet unperform'd.—What if I quit my bloody Purpose, and fly the Place! <stage>[Going, then stops.]</stage> —But whether, O whether, shall I fly!—My Master's once friendly Doors are ever shut against me; and without Money <hi>Millwood</hi> will never see me more, and Life is not to be endured without her:—She's got such firm Possession of my Heart, and governs there with such despotick Sway;—Aye, there's the Cause of all my Sin and Sorrow:—'Tis more than Love; 'tis the Fever of the Soul, and Madness of Desire.—In vain does Nature, Reason, Conscience, all oppose it; the impetuous Passion bears down all before it, and drives me on to Lust, to Theft, and Murder.—Oh Conscience! feeble Guide to Virtue, who only shows us when we go astray, but wants the Power to stop us in our Course.—Ha! in yonder shady Walk I see my Uncle.—He's alone.—Now for my Disguise.— <stage>[Plucks out a Vizor.]</stage> This is his Hour of private Meditation. Thus daily he prepares his Soul for Heaven,—whilst I—But what have I to do with Heaven!—Ha! No Struggles, Conscience.—</p>
@@ -1946,7 +1946,7 @@ that dear murder'd Saint, and me the Murderer.—And, if his Vengeance spares,�
     <div n="8" type="scene">
      <head>SCENE VIII.</head>
      <stage>Trueman.</stage>
-     <sp>
+     <sp who="#trueman">
       <p>He only who is a Friend can judge of my Distress.</p>
      </sp>
     </div>
@@ -1955,7 +1955,7 @@ that dear murder'd Saint, and me the Murderer.—And, if his Vengeance spares,�
      <stage>Millwood<hi>'s House.</hi>
      </stage>
      <stage>Millwood.</stage>
-     <sp>
+     <sp who="#millwood">
       <p>I wish I knew the Event of his Design;—the Attempt without Success would ruin him.—Well! what have I to apprehend from that? I fear too much. The Mischief being only intended, his Friends, in pity of his Youth, turn all their Rage on me. I should have thought of that before.—Suppose the Deed done, then, and then only I shall be secure; or what if he returns without attempting it at all?</p>
      </sp>
     </div>
@@ -2104,7 +2104,7 @@ him of Murder; and will appear to make good my Charge. <stage>[They seize him.</
     <div n="15" type="scene">
      <head>SCENE XV.</head>
      <stage>Millwood.</stage>
-     <sp>
+     <sp who="#millwood">
       <p>They disapprove of my Conduct,—and mean to take this Opportunity to set up for themselves.—My Ruin is resolv'd,—I see my Danger,
 <pb n="49" facs="60"/>
 but scorn both it and them.—I was not born to fall by such weak Instruments.— <stage>[Going.</stage>
@@ -2447,7 +2447,7 @@ I find impossible to overcome. <stage>[Aside.]</stage> —Much lov'd—and much 
     <div n="3" type="scene">
      <head>SCENE III.</head>
      <stage>Barnwell.</stage>
-     <sp>
+     <sp who="#george_barnwell">
       <p>I find a Power within that bears my Soul above the Fears of Death, and, spight of conscious Shame and Guilt, gives me a Taste of Pleasure more than Mortal.</p>
      </sp>
     </div>
